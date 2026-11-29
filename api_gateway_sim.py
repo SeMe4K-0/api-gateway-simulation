@@ -6,7 +6,7 @@ from scipy import stats
 
 # Параметры модели
 BASE = dict(Nm=195, Nh=5, Im=3.0, Ih=0.025, ma=2, A=0.005, p=1.0, B1=50,
-            C=9, R=9.0, tau=0.5, B2=200, ms=7, S=0.050, B3=55, T=600.0, T0=20.0,
+            C=9, R=9.0, tau=0.5, B2=200, ms=7, S=0.050, B3=55, T=600.0, T0=0.0,
             buckets=True)
 REASONS = ('q1', 'auth', 'q2', 'tmo', 'q3')   # причины отказов
 
